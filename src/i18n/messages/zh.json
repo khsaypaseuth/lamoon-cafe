@@ -1,0 +1,144 @@
+{
+  "nav": {
+    "home": "首页",
+    "about": "关于我们",
+    "menu": "菜单",
+    "branches": "分店",
+    "gallery": "相册",
+    "promotions": "优惠活动",
+    "reservation": "预订",
+    "contact": "联系我们"
+  },
+  "common": {
+    "viewMenu": "查看菜单",
+    "findBranches": "查找分店",
+    "viewAll": "查看全部",
+    "learnMore": "了解更多",
+    "reserveTable": "预订座位",
+    "getDirections": "获取路线",
+    "callNow": "立即致电",
+    "openMap": "打开地图",
+    "followUs": "关注我们",
+    "since": "始于 1950",
+    "loading": "加载中…"
+  },
+  "hero": {
+    "title": "拉蒙 1950",
+    "subtitle": "经典风味、温暖时光与永恒的咖啡体验"
+  },
+  "home": {
+    "welcomeEyebrow": "欢迎",
+    "welcomeTitle": "欢迎来到拉蒙 1950",
+    "welcomeText": "一家经典的咖啡馆与小酒馆，为热爱优质咖啡、美味佳肴和温馨放松氛围的人而设。我们将永恒的咖啡馆风格与现代舒适融为一体——是享用早餐、午餐、商务会面、家庭时光与特别时刻的理想之地。",
+    "featuredEyebrow": "招牌",
+    "featuredTitle": "招牌饮品与美食",
+    "featuredText": "用心打造的人气之选，等您品味。",
+    "branchesEyebrow": "光临",
+    "branchesTitle": "我们的分店",
+    "branchesText": "今日两家温馨门店，未来还将更多。",
+    "galleryEyebrow": "瞬间",
+    "galleryTitle": "拉蒙一瞥",
+    "promoEyebrow": "优惠",
+    "promoTitle": "当前优惠",
+    "socialEyebrow": "保持联系",
+    "socialTitle": "关注我们的故事",
+    "socialText": "在 Facebook 和 TikTok 上关注我们，获取最新饮品、美食与优惠。",
+    "contactCtaTitle": "与我们相聚",
+    "contactCtaText": "立即预订座位或光临我们的任一分店。",
+    "ourStory": "我们的故事"
+  },
+  "about": {
+    "eyebrow": "我们的故事",
+    "title": "关于拉蒙 1950",
+    "p1": "拉蒙 1950 是一家经典的咖啡馆与小酒馆，为热爱优质咖啡、美味佳肴和温馨放松氛围的人而设。我们的理念是将永恒的咖啡馆风格与现代舒适融为一体，让拉蒙 1950 成为享用早餐、午餐、商务会面、家庭时光与特别时刻的理想之地。",
+    "p2": "每一杯、每一盘都用心制作，在优雅而温馨的环境中呈现。我们相信，美好的时光源于美食与温暖的陪伴。",
+    "p3": "拉蒙 1950 目前拥有两家分店，未来我们计划开设更多门店——将经典而温暖的款待带给更多顾客。",
+    "valuesTitle": "我们的坚持",
+    "value1Title": "优质咖啡",
+    "value1Text": "精选咖啡豆，每一杯都匠心冲煮。",
+    "value2Title": "温馨氛围",
+    "value2Text": "适合各种场合的放松优雅空间。",
+    "value3Title": "永恒风格",
+    "value3Text": "经典咖啡馆魅力融合现代舒适。",
+    "branchCount": "今日两家分店——并在不断成长。"
+  },
+  "menu": {
+    "eyebrow": "我们的菜单",
+    "title": "菜单",
+    "intro": "咖啡、茶、抹茶、冰沙、烘焙、早餐、主菜与甜点——为您一天中的每个时刻精心打造。",
+    "signature": "招牌",
+    "priceNote": "价格为示例，可能会有所调整。"
+  },
+  "branches": {
+    "eyebrow": "光临",
+    "title": "我们的分店",
+    "intro": "寻找离您最近的拉蒙 1950。新分店即将到来。",
+    "hours": "营业时间",
+    "phone": "电话",
+    "comingSoon": "更多分店即将开业"
+  },
+  "gallery": {
+    "eyebrow": "相册",
+    "title": "拉蒙的瞬间",
+    "intro": "走进我们的世界——温馨的环境、精美的饮品与美味的佳肴。",
+    "all": "全部"
+  },
+  "promotions": {
+    "eyebrow": "优惠",
+    "title": "优惠与季节活动",
+    "intro": "用我们的最新优惠犒赏自己。",
+    "validUntil": "有效期至",
+    "cta": "查看详情",
+    "socialNote": "在 Facebook 和 TikTok 上关注我们，获取最新优惠。"
+  },
+  "reservation": {
+    "eyebrow": "预订",
+    "title": "预订座位",
+    "intro": "在拉蒙 1950 预订您的时光。我们期待您的光临。",
+    "fullName": "姓名",
+    "phone": "电话号码",
+    "branch": "选择分店",
+    "branchPlaceholder": "请选择分店",
+    "date": "日期",
+    "time": "时间",
+    "guests": "人数",
+    "request": "特殊要求",
+    "requestPlaceholder": "有任何特殊要求吗？（可选）",
+    "submit": "确认预订",
+    "quickContact": "快速联系",
+    "success": "谢谢！我们已收到您的预订请求，将尽快与您联系确认。",
+    "error": "出现错误。请重试或直接致电我们。"
+  },
+  "contact": {
+    "eyebrow": "联系",
+    "title": "联系我们",
+    "intro": "我们期待您的来信。可通过电话、社交媒体或下方表单与我们联系。",
+    "name": "姓名",
+    "phone": "电话",
+    "email": "邮箱",
+    "message": "留言",
+    "messagePlaceholder": "我们能为您做些什么？",
+    "submit": "发送留言",
+    "branchPhones": "各分店电话",
+    "findUs": "找到我们",
+    "success": "感谢您的留言！我们会尽快回复。",
+    "error": "出现错误。请重试或直接致电我们。"
+  },
+  "footer": {
+    "tagline": "经典风味、温暖时光与永恒的咖啡体验。",
+    "explore": "探索",
+    "visit": "光临",
+    "connect": "联系",
+    "rights": "版权所有。",
+    "madeWith": "咖啡馆与小酒馆"
+  },
+  "form": {
+    "required": "此栏为必填",
+    "invalidEmail": "请输入有效的邮箱",
+    "invalidPhone": "请输入有效的电话号码",
+    "sending": "发送中…"
+  },
+  "language": {
+    "switch": "语言"
+  }
+}

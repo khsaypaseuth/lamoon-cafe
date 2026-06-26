@@ -1,0 +1,144 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "menu": "Menu",
+    "branches": "Branches",
+    "gallery": "Gallery",
+    "promotions": "Promotions",
+    "reservation": "Reservation",
+    "contact": "Contact Us"
+  },
+  "common": {
+    "viewMenu": "View Menu",
+    "findBranches": "Find Our Branches",
+    "viewAll": "View All",
+    "learnMore": "Learn More",
+    "reserveTable": "Reserve a Table",
+    "getDirections": "Get Directions",
+    "callNow": "Call Now",
+    "openMap": "Open in Maps",
+    "followUs": "Follow Us",
+    "since": "Est. 1950",
+    "loading": "Loading…"
+  },
+  "hero": {
+    "title": "Lamoon 1950",
+    "subtitle": "Classic taste, warm moments, and timeless cafe experience"
+  },
+  "home": {
+    "welcomeEyebrow": "Welcome",
+    "welcomeTitle": "Welcome to Lamoon 1950",
+    "welcomeText": "A classic cafe and bistro created for people who enjoy quality coffee, delicious food, and a warm, relaxing atmosphere. We blend timeless cafe style with modern comfort — a place for breakfast, lunch, meetings, family time, and special moments.",
+    "featuredEyebrow": "Signature",
+    "featuredTitle": "Featured Drinks & Food",
+    "featuredText": "A taste of our most loved creations, crafted with care.",
+    "branchesEyebrow": "Visit Us",
+    "branchesTitle": "Our Branches",
+    "branchesText": "Two warm locations today, with more to come.",
+    "galleryEyebrow": "Moments",
+    "galleryTitle": "A Glimpse of Lamoon",
+    "promoEyebrow": "Offers",
+    "promoTitle": "Current Promotions",
+    "socialEyebrow": "Stay Connected",
+    "socialTitle": "Follow Our Story",
+    "socialText": "Follow us on Facebook and TikTok for the latest drinks, dishes, and promotions.",
+    "contactCtaTitle": "Come Sit With Us",
+    "contactCtaText": "Reserve a table or visit one of our branches today.",
+    "ourStory": "Our Story"
+  },
+  "about": {
+    "eyebrow": "Our Story",
+    "title": "About Lamoon 1950",
+    "p1": "Lamoon 1950 is a classic cafe and bistro created for people who enjoy quality coffee, delicious food, and a warm relaxing atmosphere. Our concept is to combine timeless cafe style with modern comfort, making Lamoon 1950 a place for breakfast, lunch, meetings, family time, and special moments.",
+    "p2": "Every cup and every plate is prepared with care, served in a setting designed to feel elegant yet welcoming. We believe great moments are made around great food and warm company.",
+    "p3": "Lamoon 1950 currently has two branches, and we plan to expand to more locations in the future — bringing our classic, warm hospitality to even more guests.",
+    "valuesTitle": "What We Stand For",
+    "value1Title": "Quality Coffee",
+    "value1Text": "Carefully sourced beans, expertly brewed every time.",
+    "value2Title": "Warm Atmosphere",
+    "value2Text": "A relaxing, elegant space for every occasion.",
+    "value3Title": "Timeless Style",
+    "value3Text": "Classic cafe charm meets modern comfort.",
+    "branchCount": "Two branches today — and growing."
+  },
+  "menu": {
+    "eyebrow": "Our Menu",
+    "title": "Menu",
+    "intro": "Coffee, tea, matcha, smoothies, bakery, breakfast, hearty dishes, and desserts — crafted for every moment of your day.",
+    "signature": "Signature",
+    "priceNote": "Prices are placeholders and may be updated."
+  },
+  "branches": {
+    "eyebrow": "Visit Us",
+    "title": "Our Branches",
+    "intro": "Find your nearest Lamoon 1950. New branches are on the way.",
+    "hours": "Opening Hours",
+    "phone": "Phone",
+    "comingSoon": "More branches coming soon"
+  },
+  "gallery": {
+    "eyebrow": "Gallery",
+    "title": "Moments at Lamoon",
+    "intro": "Step inside our world of warm interiors, beautiful drinks, and delicious food.",
+    "all": "All"
+  },
+  "promotions": {
+    "eyebrow": "Offers",
+    "title": "Promotions & Seasonal Offers",
+    "intro": "Treat yourself to our latest offers.",
+    "validUntil": "Valid until",
+    "cta": "View Details",
+    "socialNote": "Follow us on Facebook and TikTok for the latest promotions."
+  },
+  "reservation": {
+    "eyebrow": "Reservation",
+    "title": "Reserve a Table",
+    "intro": "Book your moment at Lamoon 1950. We look forward to welcoming you.",
+    "fullName": "Full Name",
+    "phone": "Phone Number",
+    "branch": "Select Branch",
+    "branchPlaceholder": "Choose a branch",
+    "date": "Date",
+    "time": "Time",
+    "guests": "Number of Guests",
+    "request": "Special Request",
+    "requestPlaceholder": "Any special requests? (optional)",
+    "submit": "Confirm Reservation",
+    "quickContact": "Quick Contact",
+    "success": "Thank you! Your reservation request has been received. We will contact you shortly to confirm.",
+    "error": "Something went wrong. Please try again or call us directly."
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Contact Us",
+    "intro": "We'd love to hear from you. Reach us by phone, social media, or the form below.",
+    "name": "Name",
+    "phone": "Phone",
+    "email": "Email",
+    "message": "Message",
+    "messagePlaceholder": "How can we help you?",
+    "submit": "Send Message",
+    "branchPhones": "Branch Phone Numbers",
+    "findUs": "Find Us",
+    "success": "Thank you for your message! We'll get back to you soon.",
+    "error": "Something went wrong. Please try again or call us directly."
+  },
+  "footer": {
+    "tagline": "Classic taste, warm moments, and timeless cafe experience.",
+    "explore": "Explore",
+    "visit": "Visit",
+    "connect": "Connect",
+    "rights": "All rights reserved.",
+    "madeWith": "Cafe & Bistro"
+  },
+  "form": {
+    "required": "This field is required",
+    "invalidEmail": "Please enter a valid email",
+    "invalidPhone": "Please enter a valid phone number",
+    "sending": "Sending…"
+  },
+  "language": {
+    "switch": "Language"
+  }
+}

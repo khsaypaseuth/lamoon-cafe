@@ -1,0 +1,144 @@
+{
+  "nav": {
+    "home": "Trang chủ",
+    "about": "Về chúng tôi",
+    "menu": "Thực đơn",
+    "branches": "Chi nhánh",
+    "gallery": "Thư viện ảnh",
+    "promotions": "Khuyến mãi",
+    "reservation": "Đặt bàn",
+    "contact": "Liên hệ"
+  },
+  "common": {
+    "viewMenu": "Xem thực đơn",
+    "findBranches": "Tìm chi nhánh",
+    "viewAll": "Xem tất cả",
+    "learnMore": "Tìm hiểu thêm",
+    "reserveTable": "Đặt bàn",
+    "getDirections": "Chỉ đường",
+    "callNow": "Gọi ngay",
+    "openMap": "Mở bản đồ",
+    "followUs": "Theo dõi",
+    "since": "Thành lập 1950",
+    "loading": "Đang tải…"
+  },
+  "hero": {
+    "title": "Lamoon 1950",
+    "subtitle": "Hương vị cổ điển, khoảnh khắc ấm áp và trải nghiệm cà phê vượt thời gian"
+  },
+  "home": {
+    "welcomeEyebrow": "Chào mừng",
+    "welcomeTitle": "Chào mừng đến Lamoon 1950",
+    "welcomeText": "Một quán cà phê và bistro cổ điển dành cho những ai yêu thích cà phê chất lượng, món ăn ngon và không gian ấm áp thư giãn. Chúng tôi kết hợp phong cách cà phê vượt thời gian với sự tiện nghi hiện đại — nơi lý tưởng cho bữa sáng, bữa trưa, các cuộc họp, thời gian gia đình và những khoảnh khắc đặc biệt.",
+    "featuredEyebrow": "Đặc trưng",
+    "featuredTitle": "Đồ uống & Món ăn nổi bật",
+    "featuredText": "Hương vị của những món được yêu thích nhất, chế biến tận tâm.",
+    "branchesEyebrow": "Ghé thăm",
+    "branchesTitle": "Chi nhánh của chúng tôi",
+    "branchesText": "Hai địa điểm ấm cúng hôm nay, và còn nhiều hơn nữa.",
+    "galleryEyebrow": "Khoảnh khắc",
+    "galleryTitle": "Thoáng nhìn Lamoon",
+    "promoEyebrow": "Ưu đãi",
+    "promoTitle": "Khuyến mãi hiện tại",
+    "socialEyebrow": "Kết nối",
+    "socialTitle": "Theo dõi câu chuyện của chúng tôi",
+    "socialText": "Theo dõi chúng tôi trên Facebook và TikTok để cập nhật đồ uống, món ăn và khuyến mãi mới nhất.",
+    "contactCtaTitle": "Hãy ngồi cùng chúng tôi",
+    "contactCtaText": "Đặt bàn hoặc ghé thăm một trong các chi nhánh của chúng tôi hôm nay.",
+    "ourStory": "Câu chuyện của chúng tôi"
+  },
+  "about": {
+    "eyebrow": "Câu chuyện của chúng tôi",
+    "title": "Về Lamoon 1950",
+    "p1": "Lamoon 1950 là một quán cà phê và bistro cổ điển dành cho những ai yêu thích cà phê chất lượng, món ăn ngon và không gian ấm áp thư giãn. Ý tưởng của chúng tôi là kết hợp phong cách cà phê vượt thời gian với sự tiện nghi hiện đại, biến Lamoon 1950 thành nơi lý tưởng cho bữa sáng, bữa trưa, các cuộc họp, thời gian gia đình và những khoảnh khắc đặc biệt.",
+    "p2": "Mỗi tách cà phê và mỗi món ăn đều được chuẩn bị tận tâm, phục vụ trong không gian vừa sang trọng vừa thân thiện. Chúng tôi tin rằng những khoảnh khắc tuyệt vời đến từ món ăn ngon và những người bạn ấm áp.",
+    "p3": "Lamoon 1950 hiện có hai chi nhánh, và chúng tôi dự định mở rộng thêm nhiều địa điểm trong tương lai — mang sự hiếu khách cổ điển, ấm áp đến nhiều khách hàng hơn.",
+    "valuesTitle": "Giá trị của chúng tôi",
+    "value1Title": "Cà phê chất lượng",
+    "value1Text": "Hạt cà phê tuyển chọn, pha chế điêu luyện mỗi lần.",
+    "value2Title": "Không gian ấm áp",
+    "value2Text": "Không gian thư giãn, sang trọng cho mọi dịp.",
+    "value3Title": "Phong cách vượt thời gian",
+    "value3Text": "Nét quyến rũ cà phê cổ điển hòa cùng tiện nghi hiện đại.",
+    "branchCount": "Hai chi nhánh hôm nay — và đang phát triển."
+  },
+  "menu": {
+    "eyebrow": "Thực đơn",
+    "title": "Thực đơn",
+    "intro": "Cà phê, trà, matcha, sinh tố, bánh, bữa sáng, món chính và tráng miệng — chế biến cho mọi khoảnh khắc trong ngày.",
+    "signature": "Đặc trưng",
+    "priceNote": "Giá chỉ mang tính tham khảo và có thể thay đổi."
+  },
+  "branches": {
+    "eyebrow": "Ghé thăm",
+    "title": "Chi nhánh của chúng tôi",
+    "intro": "Tìm Lamoon 1950 gần bạn nhất. Các chi nhánh mới đang trên đường đến.",
+    "hours": "Giờ mở cửa",
+    "phone": "Điện thoại",
+    "comingSoon": "Sắp có thêm chi nhánh"
+  },
+  "gallery": {
+    "eyebrow": "Thư viện ảnh",
+    "title": "Khoảnh khắc tại Lamoon",
+    "intro": "Bước vào thế giới của không gian ấm cúng, đồ uống đẹp mắt và món ăn ngon.",
+    "all": "Tất cả"
+  },
+  "promotions": {
+    "eyebrow": "Ưu đãi",
+    "title": "Khuyến mãi & Ưu đãi theo mùa",
+    "intro": "Tự thưởng cho mình với những ưu đãi mới nhất.",
+    "validUntil": "Có hiệu lực đến",
+    "cta": "Xem chi tiết",
+    "socialNote": "Theo dõi chúng tôi trên Facebook và TikTok để cập nhật khuyến mãi mới nhất."
+  },
+  "reservation": {
+    "eyebrow": "Đặt bàn",
+    "title": "Đặt bàn",
+    "intro": "Đặt khoảnh khắc của bạn tại Lamoon 1950. Chúng tôi mong được đón tiếp bạn.",
+    "fullName": "Họ và tên",
+    "phone": "Số điện thoại",
+    "branch": "Chọn chi nhánh",
+    "branchPlaceholder": "Chọn một chi nhánh",
+    "date": "Ngày",
+    "time": "Giờ",
+    "guests": "Số khách",
+    "request": "Yêu cầu đặc biệt",
+    "requestPlaceholder": "Có yêu cầu đặc biệt nào không? (tùy chọn)",
+    "submit": "Xác nhận đặt bàn",
+    "quickContact": "Liên hệ nhanh",
+    "success": "Cảm ơn bạn! Chúng tôi đã nhận được yêu cầu đặt bàn. Chúng tôi sẽ liên hệ sớm để xác nhận.",
+    "error": "Đã xảy ra lỗi. Vui lòng thử lại hoặc gọi trực tiếp cho chúng tôi."
+  },
+  "contact": {
+    "eyebrow": "Liên hệ",
+    "title": "Liên hệ với chúng tôi",
+    "intro": "Chúng tôi rất mong nhận được tin từ bạn. Liên hệ qua điện thoại, mạng xã hội hoặc biểu mẫu dưới đây.",
+    "name": "Tên",
+    "phone": "Điện thoại",
+    "email": "Email",
+    "message": "Tin nhắn",
+    "messagePlaceholder": "Chúng tôi có thể giúp gì cho bạn?",
+    "submit": "Gửi tin nhắn",
+    "branchPhones": "Số điện thoại các chi nhánh",
+    "findUs": "Tìm chúng tôi",
+    "success": "Cảm ơn tin nhắn của bạn! Chúng tôi sẽ phản hồi sớm.",
+    "error": "Đã xảy ra lỗi. Vui lòng thử lại hoặc gọi trực tiếp cho chúng tôi."
+  },
+  "footer": {
+    "tagline": "Hương vị cổ điển, khoảnh khắc ấm áp và trải nghiệm cà phê vượt thời gian.",
+    "explore": "Khám phá",
+    "visit": "Ghé thăm",
+    "connect": "Kết nối",
+    "rights": "Bảo lưu mọi quyền.",
+    "madeWith": "Cà phê & Bistro"
+  },
+  "form": {
+    "required": "Vui lòng điền thông tin này",
+    "invalidEmail": "Vui lòng nhập email hợp lệ",
+    "invalidPhone": "Vui lòng nhập số điện thoại hợp lệ",
+    "sending": "Đang gửi…"
+  },
+  "language": {
+    "switch": "Ngôn ngữ"
+  }
+}
