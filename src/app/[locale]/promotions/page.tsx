@@ -10,11 +10,10 @@ import Reveal from '@/components/Reveal';
 import SocialLinks from '@/components/SocialLinks';
 
 export async function generateMetadata({
-  params,
+  params: { locale },
 }: {
-  params: Promise<{ locale: string }>;
+  params: { locale: string };
 }): Promise<Metadata> {
-  const { locale } = await params;
   return buildMetadata(locale, '/promotions', 'promotions.title', 'promotions.intro');
 }
 

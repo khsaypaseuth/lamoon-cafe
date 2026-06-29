@@ -5,17 +5,17 @@ import { Phone, MapPin } from 'lucide-react';
 import { branches } from '@/data/branches';
 import { site } from '@/data/site';
 import { buildMetadata } from '@/lib/seo';
+import { telHref } from '@/lib/ui';
 import PageHeader from '@/components/PageHeader';
 import ContactForm from '@/components/ContactForm';
 import SocialLinks from '@/components/SocialLinks';
 import Reveal from '@/components/Reveal';
 
 export async function generateMetadata({
-  params,
+  params: { locale },
 }: {
-  params: Promise<{ locale: string }>;
+  params: { locale: string };
 }): Promise<Metadata> {
-  const { locale } = await params;
   return buildMetadata(locale, '/contact', 'contact.title', 'contact.intro');
 }
 
@@ -42,7 +42,7 @@ export default function ContactPage({ params }: { params: { locale: string } }) 
                       <p className="text-sm text-gold-dark">{b.nameLao}</p>
                       <div className="mt-3 flex flex-wrap gap-4 text-sm">
                         <a
-                          href={`tel:${b.phone.replace(/\s/g, '')}`}
+                          href={telHref(b.phone)}
                           className="flex items-center gap-2 text-brand-600 transition-colors hover:text-gold-dark"
                         >
                           <Phone className="h-4 w-4" /> {b.phone}

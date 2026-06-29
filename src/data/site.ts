@@ -6,8 +6,10 @@ export const site = {
   name: 'Lamoon 1950',
   nameLao: 'ລະມຸນ 1950',
   tagline: 'Cafe & Bistro',
-  // Used for SEO canonical / Open Graph / sitemap. Change after deployment.
-  url: 'https://lamoon1950.com',
+  // Used for SEO canonical / Open Graph / sitemap.
+  // Set NEXT_PUBLIC_SITE_URL in your host env (e.g. Replit Secrets) to the live
+  // domain. Falls back to the placeholder below if unset.
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://lamoon1950.com',
   logo: '/images/logo.png',
   logoWhite: '/images/whitelogo.png',
   ogImage: '/images/Sythan/decor/night.jpg',

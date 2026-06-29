@@ -10,11 +10,10 @@ import SectionHeading from '@/components/SectionHeading';
 import Reveal from '@/components/Reveal';
 
 export async function generateMetadata({
-  params,
+  params: { locale },
 }: {
-  params: Promise<{ locale: string }>;
+  params: { locale: string };
 }): Promise<Metadata> {
-  const { locale } = await params;
   return buildMetadata(locale, '/about', 'about.title', 'about.p1');
 }
 

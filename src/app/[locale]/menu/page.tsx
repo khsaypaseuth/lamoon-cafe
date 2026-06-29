@@ -9,11 +9,10 @@ import MenuCard from '@/components/MenuCard';
 import Reveal from '@/components/Reveal';
 
 export async function generateMetadata({
-  params,
+  params: { locale },
 }: {
-  params: Promise<{ locale: string }>;
+  params: { locale: string };
 }): Promise<Metadata> {
-  const { locale } = await params;
   return buildMetadata(locale, '/menu', 'menu.title', 'menu.intro');
 }
 

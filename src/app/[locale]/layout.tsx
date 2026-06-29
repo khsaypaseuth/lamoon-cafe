@@ -30,12 +30,11 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({
-  params,
+  params: { locale },
 }: {
-  params: Promise<{ locale: string }>;
+  params: { locale: string };
 }): Promise<Metadata> {
-  const { locale } = await params;
-  const meta = await buildMetadata(locale, '');
+  const meta = await buildMetadata(locale, '', undefined, 'home.welcomeText');
   return {
     metadataBase: new URL(site.url),
     ...meta,
@@ -45,12 +44,11 @@ export async function generateMetadata({
 
 export default async function LocaleLayout({
   children,
-  params,
+  params: { locale },
 }: {
   children: React.ReactNode;
-  params: Promise<{ locale: string }>;
+  params: { locale: string };
 }) {
-  const { locale } = await params;
   if (!routing.locales.includes(locale as never)) {
     notFound();
   }

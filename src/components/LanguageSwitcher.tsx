@@ -3,7 +3,7 @@
 import { useState, useRef, useEffect } from 'react';
 import { useLocale } from 'next-intl';
 import { ChevronDown, Check } from 'lucide-react';
-import { usePathname, useRouter, locales, type Locale } from '@/i18n/routing';
+import { usePathname, useRouter, locales, localeNames, type Locale } from '@/i18n/routing';
 
 // Flag emoji per locale (English uses the UK flag)
 const flags: Record<Locale, string> = {
@@ -25,8 +25,15 @@ export default function LanguageSwitcher({ light = false }: { light?: boolean })
     function onClick(e: MouseEvent) {
       if (ref.current && !ref.current.contains(e.target as Node)) setOpen(false);
     }
+    function onKey(e: KeyboardEvent) {
+      if (e.key === 'Escape') setOpen(false);
+    }
     document.addEventListener('mousedown', onClick);
-    return () => document.removeEventListener('mousedown', onClick);
+    document.addEventListener('keydown', onKey);
+    return () => {
+      document.removeEventListener('mousedown', onClick);
+      document.removeEventListener('keydown', onKey);
+    };
   }, []);
 
   function change(next: Locale) {
@@ -39,6 +46,8 @@ export default function LanguageSwitcher({ light = false }: { light?: boolean })
       <button
         onClick={() => setOpen((o) => !o)}
         aria-label="Change language"
+        aria-haspopup="listbox"
+        aria-expanded={open}
         className={`flex items-center gap-1 rounded-full border px-2.5 py-1.5 transition-colors ${
           light
             ? 'border-cream-100/30 text-cream-100 hover:bg-cream-100/10'
@@ -52,12 +61,19 @@ export default function LanguageSwitcher({ light = false }: { light?: boolean })
       </button>
 
       {open && (
-        <div className="absolute right-0 z-50 mt-2 w-14 overflow-hidden rounded-xl border border-brand-100 bg-cream-50 py-1 shadow-soft">
+        <div
+          role="listbox"
+          aria-label="Language"
+          className="absolute right-0 z-50 mt-2 w-14 overflow-hidden rounded-xl border border-brand-100 bg-cream-50 py-1 shadow-soft"
+        >
           {locales.map((l) => (
             <button
               key={l}
               onClick={() => change(l)}
-              aria-label={l}
+              role="option"
+              aria-selected={l === locale}
+              aria-label={localeNames[l]}
+              title={localeNames[l]}
               className="relative flex w-full items-center justify-center py-2 transition-colors hover:bg-brand-50"
             >
               <span className="text-xl leading-none">{flags[l]}</span>

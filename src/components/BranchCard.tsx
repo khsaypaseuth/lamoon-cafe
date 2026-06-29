@@ -2,6 +2,7 @@ import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 import { Phone, MapPin, Clock } from 'lucide-react';
 import type { Branch } from '@/data/branches';
+import { telHref } from '@/lib/ui';
 
 export default function BranchCard({ branch }: { branch: Branch }) {
   const t = useTranslations();
@@ -36,7 +37,7 @@ export default function BranchCard({ branch }: { branch: Branch }) {
             </span>
           </p>
           <a
-            href={`tel:${branch.phone.replace(/\s/g, '')}`}
+            href={telHref(branch.phone)}
             className="flex items-center gap-3 transition-colors hover:text-gold-dark"
           >
             <Phone className="h-4 w-4 shrink-0 text-gold-dark" />
@@ -50,7 +51,8 @@ export default function BranchCard({ branch }: { branch: Branch }) {
               src={branch.mapEmbed}
               title={`Map of ${branch.name}`}
               loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
+              referrerPolicy="strict-origin-when-cross-origin"
+              sandbox="allow-scripts allow-same-origin allow-popups"
               className="h-44 w-full"
             />
           </div>
@@ -61,7 +63,7 @@ export default function BranchCard({ branch }: { branch: Branch }) {
             <MapPin className="h-4 w-4" />
             {t('common.getDirections')}
           </a>
-          <a href={`tel:${branch.phone.replace(/\s/g, '')}`} className="btn-outline">
+          <a href={telHref(branch.phone)} className="btn-outline">
             <Phone className="h-4 w-4" />
             {t('common.callNow')}
           </a>

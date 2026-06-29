@@ -6,11 +6,10 @@ import PageHeader from '@/components/PageHeader';
 import GalleryGrid from '@/components/GalleryGrid';
 
 export async function generateMetadata({
-  params,
+  params: { locale },
 }: {
-  params: Promise<{ locale: string }>;
+  params: { locale: string };
 }): Promise<Metadata> {
-  const { locale } = await params;
   return buildMetadata(locale, '/gallery', 'gallery.title', 'gallery.intro');
 }
 

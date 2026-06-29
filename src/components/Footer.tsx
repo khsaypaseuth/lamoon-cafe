@@ -4,6 +4,7 @@ import { Phone, MapPin } from 'lucide-react';
 import { Link } from '@/i18n/routing';
 import { site } from '@/data/site';
 import { branches } from '@/data/branches';
+import { telHref } from '@/lib/ui';
 import SocialLinks from './SocialLinks';
 
 const exploreLinks = [
@@ -64,7 +65,7 @@ export default function Footer() {
               <li key={b.id}>
                 <p className="font-medium text-cream-100">{b.name}</p>
                 <a
-                  href={`tel:${b.phone.replace(/\s/g, '')}`}
+                  href={telHref(b.phone)}
                   className="mt-1 flex items-center gap-2 text-cream-200/70 transition-colors hover:text-gold"
                 >
                   <Phone className="h-3.5 w-3.5" /> {b.phone}

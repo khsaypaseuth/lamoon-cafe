@@ -59,4 +59,10 @@
   .gold-divider {
     @apply mx-auto h-px w-24 bg-gold-line;
   }
+
+  /* Subtle gold dotted texture for dark sections */
+  .dotted-gold {
+    background-image: radial-gradient(circle at 1px 1px, #c9a86a 1px, transparent 0);
+    background-size: 28px 28px;
+  }
 }

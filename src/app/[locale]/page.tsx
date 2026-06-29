@@ -18,13 +18,13 @@ import GalleryGrid from '@/components/GalleryGrid';
 import SocialLinks from '@/components/SocialLinks';
 import JsonLd from '@/components/JsonLd';
 
-// A few signature picks for the homepage "Featured" section
-const featured = [
-  menu[0].items[0], // espresso
-  menu.find((c) => c.id === 'main-dishes')!.items[0], // salmon
-  menu.find((c) => c.id === 'bakery')!.items[0], // waffle
-  menu.find((c) => c.id === 'matcha')!.items[0], // matcha
-];
+// A few signature picks for the homepage "Featured" section.
+// Looks up the first item of each category by id; silently skips any missing
+// category so renaming/reordering menu.ts can never crash the homepage.
+type FeaturedItem = (typeof menu)[number]['items'][number];
+const featured: FeaturedItem[] = ['coffee', 'main-dishes', 'bakery', 'matcha']
+  .map((id) => menu.find((c) => c.id === id)?.items[0])
+  .filter((item): item is FeaturedItem => Boolean(item));
 
 export default function HomePage({ params }: { params: { locale: string } }) {
   setRequestLocale(params.locale);
@@ -36,7 +36,7 @@ function HomeContent() {
 
   return (
     <>
-      <JsonLd />
+      <JsonLd description={t('home.welcomeText')} />
       <Hero />
 
       {/* Welcome */}
@@ -182,7 +182,7 @@ function HomeContent() {
 
       {/* Social */}
       <section className="relative overflow-hidden bg-brand-800 py-24 text-center text-cream-50">
-        <div className="absolute inset-0 opacity-10 [background-image:radial-gradient(circle_at_1px_1px,#C9A86A_1px,transparent_0)] [background-size:28px_28px]" />
+        <div className="dotted-gold absolute inset-0 opacity-10" />
         <div className="container-lux relative">
           <Reveal>
             <SectionHeading

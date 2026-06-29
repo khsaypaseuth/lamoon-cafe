@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect, useCallback } from 'react';
 import Image from 'next/image';
 import { useLocale, useTranslations } from 'next-intl';
 import { X, ChevronLeft, ChevronRight } from 'lucide-react';
@@ -24,11 +24,27 @@ export default function GalleryGrid({ limit }: { limit?: number }) {
   );
   const photos = limit ? filtered.slice(0, limit) : filtered;
 
-  const open = lightbox !== null;
-  const go = (dir: number) => {
+  const close = useCallback(() => setLightbox(null), []);
+  const go = useCallback(
+    (dir: number) => {
+      setLightbox((cur) =>
+        cur === null ? cur : (cur + dir + photos.length) % photos.length
+      );
+    },
+    [photos.length]
+  );
+
+  // Keyboard navigation while the lightbox is open
+  useEffect(() => {
     if (lightbox === null) return;
-    setLightbox((lightbox + dir + photos.length) % photos.length);
-  };
+    function onKey(e: KeyboardEvent) {
+      if (e.key === 'Escape') close();
+      else if (e.key === 'ArrowRight') go(1);
+      else if (e.key === 'ArrowLeft') go(-1);
+    }
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, [lightbox, go, close]);
 
   return (
     <div>
@@ -69,15 +85,19 @@ export default function GalleryGrid({ limit }: { limit?: number }) {
         ))}
       </div>
 
-      {open && lightbox !== null && (
+      {lightbox !== null && (
         <div
           className="fixed inset-0 z-[100] flex items-center justify-center bg-brand-900/90 p-4"
-          onClick={() => setLightbox(null)}
+          onClick={close}
+          role="dialog"
+          aria-modal="true"
+          aria-label={photos[lightbox].alt}
         >
           <button
             className="absolute right-5 top-5 text-cream-100 hover:text-gold"
-            onClick={() => setLightbox(null)}
+            onClick={close}
             aria-label="Close"
+            autoFocus
           >
             <X className="h-8 w-8" />
           </button>

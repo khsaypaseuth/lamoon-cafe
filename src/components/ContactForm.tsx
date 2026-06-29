@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { Send, CheckCircle2 } from 'lucide-react';
+import { inputClass, labelClass } from '@/lib/ui';
 
 export default function ContactForm() {
   const t = useTranslations('contact');
@@ -11,8 +12,9 @@ export default function ContactForm() {
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    const form = e.currentTarget; // capture before awaiting (event is pooled)
     setStatus('sending');
-    const data = Object.fromEntries(new FormData(e.currentTarget));
+    const data = Object.fromEntries(new FormData(form));
     try {
       const res = await fetch('/api/contact', {
         method: 'POST',
@@ -21,7 +23,7 @@ export default function ContactForm() {
       });
       if (!res.ok) throw new Error();
       setStatus('success');
-      e.currentTarget.reset();
+      form.reset();
     } catch {
       setStatus('error');
     }
@@ -38,21 +40,29 @@ export default function ContactForm() {
 
   return (
     <form onSubmit={onSubmit} className="space-y-5 rounded-2xl bg-cream-50 p-7 shadow-card sm:p-9">
+      {/* Honeypot — hidden from humans, bots fill it and get dropped */}
+      <input
+        type="text"
+        name="company"
+        tabIndex={-1}
+        autoComplete="off"
+        aria-hidden="true"
+        className="absolute left-[-9999px] h-0 w-0 opacity-0"
+      />
+
       <div className="grid gap-5 sm:grid-cols-2">
         <Field label={t('name')} name="name" required />
         <Field label={t('phone')} name="phone" type="tel" required />
       </div>
       <Field label={t('email')} name="email" type="email" />
       <div>
-        <label className="mb-1.5 block text-sm font-medium text-brand-700">
-          {t('message')}
-        </label>
+        <label className={labelClass}>{t('message')}</label>
         <textarea
           name="message"
           required
           rows={5}
           placeholder={t('messagePlaceholder')}
-          className="w-full rounded-xl border border-brand-200 bg-cream-100 px-4 py-3 text-brand-700 outline-none transition-colors placeholder:text-brand-400 focus:border-gold"
+          className={inputClass}
         />
       </div>
       {status === 'error' && <p className="text-sm text-red-700">{t('error')}</p>}
@@ -77,15 +87,10 @@ function Field({
 }) {
   return (
     <div>
-      <label className="mb-1.5 block text-sm font-medium text-brand-700">
+      <label className={labelClass}>
         {label} {required && <span className="text-gold-dark">*</span>}
       </label>
-      <input
-        type={type}
-        name={name}
-        required={required}
-        className="w-full rounded-xl border border-brand-200 bg-cream-100 px-4 py-3 text-brand-700 outline-none transition-colors placeholder:text-brand-400 focus:border-gold"
-      />
+      <input type={type} name={name} required={required} className={inputClass} />
     </div>
   );
 }

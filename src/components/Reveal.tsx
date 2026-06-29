@@ -1,6 +1,6 @@
 'use client';
 
-import { motion } from 'framer-motion';
+import { motion, useReducedMotion } from 'framer-motion';
 import { ReactNode } from 'react';
 
 type Props = {
@@ -10,6 +10,13 @@ type Props = {
 };
 
 export default function Reveal({ children, delay = 0, className }: Props) {
+  const reduce = useReducedMotion();
+
+  // Respect users who prefer reduced motion — render statically.
+  if (reduce) {
+    return <div className={className}>{children}</div>;
+  }
+
   return (
     <motion.div
       className={className}

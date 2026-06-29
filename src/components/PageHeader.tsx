@@ -7,7 +7,7 @@ type Props = {
 export default function PageHeader({ eyebrow, title, intro }: Props) {
   return (
     <section className="relative overflow-hidden bg-brand-800 pt-32 pb-16 text-center text-cream-50">
-      <div className="absolute inset-0 opacity-10 [background-image:radial-gradient(circle_at_1px_1px,#C9A86A_1px,transparent_0)] [background-size:28px_28px]" />
+      <div className="dotted-gold absolute inset-0 opacity-10" />
       <div className="container-lux relative">
         <span className="text-xs font-semibold uppercase tracking-[0.35em] text-gold">
           {eyebrow}

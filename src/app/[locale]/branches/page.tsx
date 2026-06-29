@@ -7,13 +7,13 @@ import { buildMetadata } from '@/lib/seo';
 import PageHeader from '@/components/PageHeader';
 import BranchCard from '@/components/BranchCard';
 import Reveal from '@/components/Reveal';
+import JsonLd from '@/components/JsonLd';
 
 export async function generateMetadata({
-  params,
+  params: { locale },
 }: {
-  params: Promise<{ locale: string }>;
+  params: { locale: string };
 }): Promise<Metadata> {
-  const { locale } = await params;
   return buildMetadata(locale, '/branches', 'branches.title', 'branches.intro');
 }
 
@@ -23,6 +23,7 @@ export default function BranchesPage({ params }: { params: { locale: string } })
 
   return (
     <>
+      <JsonLd description={t('intro')} />
       <PageHeader eyebrow={t('eyebrow')} title={t('title')} intro={t('intro')} />
 
       <section className="container-lux py-20">

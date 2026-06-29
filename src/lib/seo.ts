@@ -1,7 +1,16 @@
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import { site } from '@/data/site';
-import { locales, type Locale } from '@/i18n/routing';
+import { locales } from '@/i18n/routing';
+
+// Open Graph expects language_TERRITORY (e.g. zh_CN), not a bare locale code.
+const ogLocales: Record<string, string> = {
+  en: 'en_GB',
+  lo: 'lo_LA',
+  th: 'th_TH',
+  vi: 'vi_VN',
+  zh: 'zh_CN',
+};
 
 /**
  * Build per-page metadata with hreflang alternates and Open Graph tags.
@@ -36,7 +45,7 @@ export async function buildMetadata(
       url: `${site.url}/${locale}${path}`,
       siteName: site.name,
       images: [{ url: site.ogImage, width: 1200, height: 630, alt: site.name }],
-      locale,
+      locale: ogLocales[locale] ?? 'en_GB',
       type: 'website',
     },
     twitter: {
@@ -46,8 +55,4 @@ export async function buildMetadata(
       images: [site.ogImage],
     },
   };
-}
-
-export function localeOgTag(locale: Locale) {
-  return locale;
 }

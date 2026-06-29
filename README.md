@@ -57,21 +57,40 @@ public/images/           # logo + cafe / food / drinks / branch photos
 
 ### Replacing images
 
-Drop new files into `public/images/...` and update the matching path in the data
-files. Items marked `// TODO: replace` use temporary placeholders (e.g. Holiday
-Inn branch photo, tea, matcha, dedicated bakery shots).
+Drop new files directly into `public/images/...` (this is the only image folder
+the site serves) and update the matching path in the data files. Items marked
+`// TODO: replace` use temporary placeholders (e.g. tea, matcha, dedicated
+bakery shots).
 
 ### Connecting the forms
 
-The contact and reservation forms post to `/api/contact` and `/api/reservation`,
-which currently log submissions. Wire them to email, Google Sheets, or Telegram
-in `src/app/api/*/route.ts` (see the `TODO` notes).
+The contact and reservation forms post to `/api/contact` and `/api/reservation`.
+They validate input, rate-limit per IP, and block bots with a honeypot. To
+receive submissions, set **one** of these env vars (no code changes needed):
+
+| Env var(s) | Delivers to |
+| --- | --- |
+| `TELEGRAM_BOT_TOKEN` + `TELEGRAM_CHAT_ID` | A Telegram chat (easiest) |
+| `CONTACT_WEBHOOK_URL` | Any webhook (Slack / Make / Zapier / n8n …) |
+
+If none are set, submissions are accepted (the user sees success) but only a
+non-PII line is logged — so wire one up before launch.
+
+### Environment variables
+
+Set these in your host (on Replit: **Tools → Secrets**):
+
+| Variable | Purpose |
+| --- | --- |
+| `NEXT_PUBLIC_SITE_URL` | Live domain, e.g. `https://lamoon1950.com`. Drives SEO canonical URLs, Open Graph, sitemap & robots. **Set before launch.** |
+| `TELEGRAM_BOT_TOKEN` / `TELEGRAM_CHAT_ID` | Optional — deliver form submissions to Telegram. |
+| `CONTACT_WEBHOOK_URL` | Optional — deliver form submissions to a webhook. |
 
 ## 🌐 Deployment
 
-Optimized for **Vercel**. After deploying, set the production domain in
-`src/data/site.ts` (`url`) so SEO canonical URLs, Open Graph, and the sitemap are
-correct.
+Works on **Replit** (a `.replit` config is included) or **Vercel**. After
+deploying, set `NEXT_PUBLIC_SITE_URL` to your live domain so SEO canonical URLs,
+Open Graph, and the sitemap are correct.
 
 ---
 
