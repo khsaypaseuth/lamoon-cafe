@@ -20,7 +20,9 @@
     "openMap": "Open in Maps",
     "followUs": "Follow Us",
     "since": "Est. 1950",
-    "loading": "Loading…"
+    "loading": "Loading…",
+    "whatsapp": "Chat on WhatsApp",
+    "whatsappMsg": "Hello Lamoon 1950! I would like to ask about "
   },
   "hero": {
     "title": "Lamoon 1950",
@@ -40,6 +42,9 @@
     "galleryTitle": "A Glimpse of Lamoon",
     "promoEyebrow": "Offers",
     "promoTitle": "Current Promotions",
+    "testimonialsEyebrow": "Reviews",
+    "testimonialsTitle": "What Our Guests Say",
+    "testimonialsText": "Warm words from the people who make Lamoon 1950 special.",
     "socialEyebrow": "Stay Connected",
     "socialTitle": "Follow Our Story",
     "socialText": "Follow us on Facebook and TikTok for the latest drinks, dishes, and promotions.",

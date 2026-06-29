@@ -6,12 +6,14 @@ import { Link } from '@/i18n/routing';
 import { menu } from '@/data/menu';
 import { branches } from '@/data/branches';
 import { promotions } from '@/data/promotions';
+import { testimonials } from '@/data/testimonials';
 import Hero from '@/components/Hero';
 import SectionHeading from '@/components/SectionHeading';
 import Reveal from '@/components/Reveal';
 import MenuCard from '@/components/MenuCard';
 import BranchCard from '@/components/BranchCard';
 import PromotionCard from '@/components/PromotionCard';
+import TestimonialCard from '@/components/TestimonialCard';
 import GalleryGrid from '@/components/GalleryGrid';
 import SocialLinks from '@/components/SocialLinks';
 import JsonLd from '@/components/JsonLd';
@@ -155,6 +157,26 @@ function HomeContent() {
               <PromotionCard promo={p} />
             </Reveal>
           ))}
+        </div>
+      </section>
+
+      {/* Testimonials */}
+      <section className="bg-cream-200/50 py-24">
+        <div className="container-lux">
+          <Reveal>
+            <SectionHeading
+              eyebrow={t('home.testimonialsEyebrow')}
+              title={t('home.testimonialsTitle')}
+              text={t('home.testimonialsText')}
+            />
+          </Reveal>
+          <div className="mt-14 grid gap-6 md:grid-cols-3">
+            {testimonials.map((item, i) => (
+              <Reveal key={item.id} delay={i * 0.08}>
+                <TestimonialCard item={item} />
+              </Reveal>
+            ))}
+          </div>
         </div>
       </section>
 

@@ -21,21 +21,16 @@ export default function Footer() {
       <div className="container-lux grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-4">
         {/* Brand */}
         <div>
-          <div className="flex items-center gap-3">
-            <Image
-              src={site.logo}
-              alt={site.name}
-              width={48}
-              height={48}
-              className="h-12 w-12 rounded-full bg-cream-100/5 object-contain"
-            />
-            <div className="leading-tight">
-              <p className="font-serif text-xl text-cream-50">{site.name}</p>
-              <p className="text-xs uppercase tracking-[0.25em] text-gold">
-                {site.nameLao}
-              </p>
-            </div>
-          </div>
+          <Image
+            src={site.logoWhite}
+            alt={site.name}
+            width={320}
+            height={64}
+            className="h-12 w-auto object-contain"
+          />
+          <p className="mt-3 text-xs uppercase tracking-[0.25em] text-gold">
+            {site.nameLao}
+          </p>
           <p className="mt-5 max-w-xs text-sm leading-relaxed text-cream-200/70">
             {t('footer.tagline')}
           </p>

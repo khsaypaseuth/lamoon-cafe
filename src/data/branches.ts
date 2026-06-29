@@ -42,8 +42,7 @@ export const branches: Branch[] = [
     mapEmbed:
       'https://www.google.com/maps?q=Holiday+Inn+Vientiane&output=embed',
     hours: '07:00 – 22:00 (Daily)', // placeholder
-    // TODO: replace with a real photo of the Holiday Inn branch
-    photo: '/images/Sythan/decor/night.jpg',
+    photo: '/images/lamoon2.jpeg',
     address: 'Holiday Inn, Vientiane, Laos',
   },
 ];

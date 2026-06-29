@@ -20,7 +20,9 @@
     "openMap": "เปิดแผนที่",
     "followUs": "ติดตามเรา",
     "since": "ก่อตั้ง 1950",
-    "loading": "กำลังโหลด…"
+    "loading": "กำลังโหลด…",
+    "whatsapp": "แชทผ่าน WhatsApp",
+    "whatsappMsg": "สวัสดี ละมุน 1950! ฉันต้องการสอบถามเกี่ยวกับ "
   },
   "hero": {
     "title": "ละมุน 1950",
@@ -40,6 +42,9 @@
     "galleryTitle": "สัมผัส ละมุน",
     "promoEyebrow": "ข้อเสนอ",
     "promoTitle": "โปรโมชันปัจจุบัน",
+    "testimonialsEyebrow": "รีวิว",
+    "testimonialsTitle": "เสียงจากลูกค้าของเรา",
+    "testimonialsText": "คำพูดอบอุ่นจากผู้คนที่ทำให้ ละมุน 1950 พิเศษ",
     "socialEyebrow": "ติดตามเรา",
     "socialTitle": "ติดตามเรื่องราวของเรา",
     "socialText": "ติดตามเราทาง Facebook และ TikTok สำหรับเครื่องดื่ม อาหาร และโปรโมชันล่าสุด",

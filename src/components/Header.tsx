@@ -45,23 +45,15 @@ export default function Header() {
       }`}
     >
       <div className="container-lux flex h-20 items-center justify-between gap-4">
-        <Link href="/" className="flex items-center gap-3">
+        <Link href="/" className="flex items-center" aria-label={site.name}>
           <Image
-            src={site.logo}
+            src={scrolled ? site.logo : site.logoWhite}
             alt={site.name}
-            width={52}
-            height={52}
-            className="h-12 w-12 rounded-full object-contain"
+            width={300}
+            height={60}
+            className="h-10 w-auto object-contain sm:h-11"
             priority
           />
-          <span className="flex flex-col leading-none">
-            <span className="font-serif text-xl tracking-wide text-brand-700">
-              {site.name}
-            </span>
-            <span className="text-[0.65rem] uppercase tracking-[0.25em] text-gold-dark">
-              {site.tagline}
-            </span>
-          </span>
         </Link>
 
         {/* Desktop nav */}
@@ -73,7 +65,13 @@ export default function Header() {
                 key={item.key}
                 href={item.href}
                 className={`relative px-3 py-2 text-sm font-medium transition-colors ${
-                  active ? 'text-gold-dark' : 'text-brand-700 hover:text-gold-dark'
+                  active
+                    ? scrolled
+                      ? 'text-gold-dark'
+                      : 'text-gold'
+                    : scrolled
+                      ? 'text-brand-700 hover:text-gold-dark'
+                      : 'text-cream-100 hover:text-gold'
                 }`}
               >
                 {t(item.key)}
@@ -89,9 +87,11 @@ export default function Header() {
           <Link href="/reservation" className="btn-gold hidden sm:inline-flex">
             {t('reservation')}
           </Link>
-          <LanguageSwitcher />
+          <LanguageSwitcher light={!scrolled} />
           <button
-            className="flex h-10 w-10 items-center justify-center rounded-full text-brand-700 xl:hidden"
+            className={`flex h-10 w-10 items-center justify-center rounded-full xl:hidden ${
+              scrolled ? 'text-brand-700' : 'text-cream-100'
+            }`}
             onClick={() => setMobileOpen((o) => !o)}
             aria-label="Toggle menu"
           >

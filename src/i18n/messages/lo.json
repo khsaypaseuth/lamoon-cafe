@@ -20,7 +20,9 @@
     "openMap": "ເປີດແຜນທີ່",
     "followUs": "ຕິດຕາມພວກເຮົາ",
     "since": "ກໍ່ຕັ້ງ 1950",
-    "loading": "ກຳລັງໂຫຼດ…"
+    "loading": "ກຳລັງໂຫຼດ…",
+    "whatsapp": "ສົນທະນາທາງ WhatsApp",
+    "whatsappMsg": "ສະບາຍດີ ລະມຸນ 1950! ຂ້ອຍຢາກສອບຖາມກ່ຽວກັບ "
   },
   "hero": {
     "title": "ລະມຸນ 1950",
@@ -40,6 +42,9 @@
     "galleryTitle": "ສຳພັດ ລະມຸນ",
     "promoEyebrow": "ຂໍ້ສະເໜີ",
     "promoTitle": "ໂປຣໂມຊັ່ນປັດຈຸບັນ",
+    "testimonialsEyebrow": "ຣີວິວ",
+    "testimonialsTitle": "ສິ່ງທີ່ລູກຄ້າເວົ້າເຖິງ",
+    "testimonialsText": "ຄຳເວົ້າອົບອຸ່ນຈາກຄົນທີ່ເຮັດໃຫ້ ລະມຸນ 1950 ພິເສດ.",
     "socialEyebrow": "ຕິດຕາມພວກເຮົາ",
     "socialTitle": "ຕິດຕາມເລື່ອງລາວຂອງພວກເຮົາ",
     "socialText": "ຕິດຕາມພວກເຮົາທາງ Facebook ແລະ TikTok ສຳລັບເຄື່ອງດື່ມ, ອາຫານ ແລະ ໂປຣໂມຊັ່ນຫຼ້າສຸດ.",

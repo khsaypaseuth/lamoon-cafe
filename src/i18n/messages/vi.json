@@ -20,7 +20,9 @@
     "openMap": "Mở bản đồ",
     "followUs": "Theo dõi",
     "since": "Thành lập 1950",
-    "loading": "Đang tải…"
+    "loading": "Đang tải…",
+    "whatsapp": "Chat qua WhatsApp",
+    "whatsappMsg": "Xin chào Lamoon 1950! Tôi muốn hỏi về "
   },
   "hero": {
     "title": "Lamoon 1950",
@@ -40,6 +42,9 @@
     "galleryTitle": "Thoáng nhìn Lamoon",
     "promoEyebrow": "Ưu đãi",
     "promoTitle": "Khuyến mãi hiện tại",
+    "testimonialsEyebrow": "Đánh giá",
+    "testimonialsTitle": "Khách hàng nói gì về chúng tôi",
+    "testimonialsText": "Những lời ấm áp từ những người làm nên sự đặc biệt của Lamoon 1950.",
     "socialEyebrow": "Kết nối",
     "socialTitle": "Theo dõi câu chuyện của chúng tôi",
     "socialText": "Theo dõi chúng tôi trên Facebook và TikTok để cập nhật đồ uống, món ăn và khuyến mãi mới nhất.",

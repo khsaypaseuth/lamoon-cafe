@@ -23,20 +23,18 @@ export default function Hero() {
       {/* Content */}
       <div className="container-lux relative z-10 flex flex-col items-center text-center text-cream-50">
         <Image
-          src={site.logo}
+          src={site.logoWhite}
           alt={site.name}
-          width={120}
-          height={120}
+          width={560}
+          height={112}
           priority
-          className="h-24 w-24 rounded-full bg-cream-50/10 p-1 backdrop-blur-sm sm:h-28 sm:w-28"
+          className="h-auto w-64 object-contain sm:w-80 lg:w-[26rem]"
         />
+        <h1 className="sr-only">{t('hero.title')}</h1>
         <span className="mt-6 text-xs font-semibold uppercase tracking-[0.4em] text-gold">
           {site.tagline} · {t('common.since')}
         </span>
-        <h1 className="mt-4 font-serif text-5xl leading-none sm:text-6xl lg:text-8xl">
-          {t('hero.title')}
-        </h1>
-        <p className="mt-3 font-serif text-lg italic text-gold-light">
+        <p className="mt-4 font-serif text-lg italic text-gold-light">
           {site.nameLao}
         </p>
         <p className="mt-6 max-w-xl text-base leading-relaxed text-cream-100/90 sm:text-lg">

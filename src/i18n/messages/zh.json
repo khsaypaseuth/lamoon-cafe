@@ -20,7 +20,9 @@
     "openMap": "打开地图",
     "followUs": "关注我们",
     "since": "始于 1950",
-    "loading": "加载中…"
+    "loading": "加载中…",
+    "whatsapp": "通过 WhatsApp 联系",
+    "whatsappMsg": "您好，拉蒙 1950！我想咨询关于 "
   },
   "hero": {
     "title": "拉蒙 1950",
@@ -40,6 +42,9 @@
     "galleryTitle": "拉蒙一瞥",
     "promoEyebrow": "优惠",
     "promoTitle": "当前优惠",
+    "testimonialsEyebrow": "评价",
+    "testimonialsTitle": "顾客怎么说",
+    "testimonialsText": "来自让拉蒙 1950 与众不同的客人们的温暖话语。",
     "socialEyebrow": "保持联系",
     "socialTitle": "关注我们的故事",
     "socialText": "在 Facebook 和 TikTok 上关注我们，获取最新饮品、美食与优惠。",

@@ -8,6 +8,7 @@ import { site } from '@/data/site';
 import { buildMetadata } from '@/lib/seo';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import WhatsAppButton from '@/components/WhatsAppButton';
 import '../globals.css';
 
 const display = Cormorant_Garamond({
@@ -63,6 +64,7 @@ export default async function LocaleLayout({
           <Header />
           <main>{children}</main>
           <Footer />
+          <WhatsAppButton />
         </NextIntlClientProvider>
       </body>
     </html>
